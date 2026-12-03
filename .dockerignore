@@ -9,15 +9,41 @@
 !ai_server/
 !ai_server/ml/
 !ai_server/ml/word_model.py
+!data/
+!data/word/
+!data/word/manifest.csv
+!data/word/clips/
+!data/word/clips/NIA_SL_WORD1149_REAL01_F.npy
+!data/word/clips/NIA_SL_WORD1149_REAL02_F.npy
+!data/word/clips/NIA_SL_WORD1185_REAL01_F.npy
+!data/word/clips/NIA_SL_WORD1185_REAL02_F.npy
+!data/word/clips/NIA_SL_WORD1191_REAL01_F.npy
+!data/word/clips/NIA_SL_WORD1191_REAL02_F.npy
+!data/word/clips/NIA_SL_WORD1201_REAL01_F.npy
+!data/word/clips/NIA_SL_WORD1201_REAL02_F.npy
+!data/word/clips/NIA_SL_WORD1274_REAL01_F.npy
+!data/word/clips/NIA_SL_WORD1274_REAL02_F.npy
+!data/word/clips/NIA_SL_WORD1290_REAL01_F.npy
+!data/word/clips/NIA_SL_WORD1290_REAL02_F.npy
+!data/word/clips/NIA_SL_WORD1295_REAL01_F.npy
+!data/word/clips/NIA_SL_WORD1295_REAL02_F.npy
+!data/word/clips/NIA_SL_WORD1342_REAL01_F.npy
+!data/word/clips/NIA_SL_WORD1342_REAL02_F.npy
+!data/word/clips/NIA_SL_WORD1343_REAL01_F.npy
+!data/word/clips/NIA_SL_WORD1343_REAL02_F.npy
+!data/word/clips/NIA_SL_WORD1345_REAL01_F.npy
+!data/word/clips/NIA_SL_WORD1345_REAL02_F.npy
+!data/word/clips/NIA_SL_WORD1589_REAL01_F.npy
+!data/word/clips/NIA_SL_WORD1589_REAL02_F.npy
 
 !unit5.pt
 
 !unit5_words.pt
-!models/
-!models/intermediate/
-!models/intermediate/best.pt
-!models/intermediate/classes.json
 
 !intermediate_v4/
 !intermediate_v4/**
 intermediate_v4/__pycache__/
+
+!beginner_v4/
+!beginner_v4/**
+beginner_v4/__pycache__/
